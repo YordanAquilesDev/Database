@@ -1,12 +1,12 @@
-# 🗄️ Portafolio de Ingeniería y Administración de Bases de Datos (SQL Server)
+#  Portafolio de Ingeniería y Administración de Bases de Datos (SQL Server)
 
-Repositorio técnico orientado a demostrar competencias prácticas en arquitectura, modelado, programación T-SQL, seguridad, continuidad operativa y optimización en **Microsoft SQL Server**.
+Repositorio técnico orientado a demostrar competencias prácticas en arquitectura interna, modelado relacional, programación T-SQL, seguridad granular, continuidad operativa y optimización de rendimiento en **Microsoft SQL Server**.
 
 ---
 
-## 🧭 Navegación Rápida por Módulos
+##  Navegación Rápida por Módulos
 
-Haz clic en cualquier módulo para ir directamente a sus scripts, diagramas y documentación:
+Haz clic en cualquier módulo para explorar su documentación técnica, diagramas y scripts `.sql` ejecutables:
 
 [![01 Arquitectura](https://img.shields.io/badge/01-Arquitectura_y_Motor-0078D4?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)](./01-arquitectura-y-motor)
 [![02 Modelado](https://img.shields.io/badge/02-Modelado_y_DDL-2EA44F?style=for-the-badge&logo=databricks&logoColor=white)](./02-modelado-y-ddl)
@@ -18,33 +18,24 @@ Haz clic en cualquier módulo para ir directamente a sus scripts, diagramas y do
 
 ---
 
-## 📋 Resumen Ejecutivo del Repositorio
+## Resumen Ejecutivo del Repositorio
 
-| Módulo | Enfoque Técnico | Entregables Clave |
+Cada carpeta contiene su guía conceptual (`README.md`) acompañada de scripts `.sql` probados y comentados:
+
+| Módulo | Enfoque Técnico | Implementaciones y Scripts Clave |
 | :--- | :--- | :--- |
-| **[01. Arquitectura y Motor](./01-arquitectura-y-motor)** | Funcionamiento interno de SQL Server (`MDF`/`LDF`, páginas, *buffer pool*, `tempdb`). | Diagramas de flujo, configuración de *filegroups* y crecimiento controlado. |
-| **[02. Modelado y DDL](./02-modelado-y-ddl)** | Normalización (1FN a 3FN), criterios de desnormalización e integridad referencial. | Diagramas ERD, scripts `CREATE TABLE`, `CHECK`, `UNIQUE` y claves foráneas. |
-| **[03. Consultas y T-SQL](./03-consultas-y-programacion)** | Lógica de negocio, analítica y control transaccional. | CTEs, *window functions*, *stored procedures*, vistas y manejo `TRY...CATCH`. |
-| **[04. Seguridad y Acceso](./04-seguridad-y-acceso)** | Principio de mínimo privilegio y aislamiento por esquemas. | Creación de logins, usuarios, roles personalizados y matriz de permisos. |
-| **[05. Backups y Recuperación](./05-backups-y-recuperacion)** | Continuidad de negocio, RPO/RTO y recuperación ante desastres. | Scripts de respaldo *Full*, *Differential*, *Log* y pruebas de *Restore*. |
-| **[06. Rendimiento y Monitoreo](./06-rendimiento-y-monitoreo)** | Diagnóstico de cuellos de botella, índices y concurrencia. | Comparativas de *execution plans*, índices `INCLUDE` y manejo de *deadlocks*. |
-| **[07. Proyectos Prácticos](./07-proyectos-practicos)** | Soluciones completas de extremo a extremo con datos de prueba. | Caso de estudio empresarial con esquema, carga de datos y consultas clave. |
+| **[01. Arquitectura y Motor](./01-arquitectura-y-motor)** | Funcionamiento interno (`SNI`, *Query Optimizer*, *Buffer Pool*, WAL, páginas de 8 KB y `tempdb`). | Configuración de bases de datos con *filegroups* y crecimiento controlado (`01_configuracion_bd_y_filegroups.sql`) e inspección de memoria con DMVs (`02_inspeccion_motor_y_memoria.sql`). |
+| **[02. Modelado y DDL](./02-modelado-y-ddl)** | Normalización (`1FN` a `3FN`), criterios de desnormalización e integridad referencial. | Diagramas Entidad-Relación (ERD) y scripts DDL (`CREATE`, `ALTER`, `PRIMARY/FOREIGN KEY`, `UNIQUE`, `CHECK`). |
+| **[03. Consultas y T-SQL](./03-consultas-y-programacion)** | Consultas analíticas y encapsulamiento de lógica de negocio transaccional. | Consultas con CTEs y *Window Functions*, además de *Views*, *Functions*, *Triggers* y *Stored Procedures* con manejo `TRY...CATCH`. |
+| **[04. Seguridad y Acceso](./04-seguridad-y-acceso)** | Principio de mínimo privilegio, aislamiento por esquemas y protección de datos sensibles. | Gestión de `LOGIN`, `USER` y `ROLE`, control DCL (`GRANT`/`DENY`), *Dynamic Data Masking* y **Row-Level Security (RLS)** (`PedidoRegional`). |
+| **[05. Backups y Recuperación](./05-backups-y-recuperacion)** | Estrategias de continuidad operativa, modelos de recuperación (`SIMPLE` vs `FULL`) y RPO/RTO. | Scripts de respaldo *Full*, *Differential*, *Transaction Log*, verificación (`RESTORE VERIFYONLY`) y comparativa On-Premise vs Azure SQL. |
+| **[06. Rendimiento y Monitoreo](./06-rendimiento-y-monitoreo)** | Diagnóstico de cuellos de botella, concurrencia, índices y estadísticas. | Detección de bloqueos y consultas costosas en caché, análisis de **Wait Stats**, **Query Store** y optimización de planes de ejecución. |
+| **[07. Proyectos Prácticos](./07-proyectos-practicos)** | Soluciones completas de extremo a extremo con modelado ERD, DDL y lógica de negocio. | **1. `DB_Textil`:** Gestión integral de abastecimiento, producción por tallas/SKU y ventas multi-tienda.<br>**2. `DB_Granja`:** Sistema de monitoreo y trazabilidad operativa agropecuaria. |
 
 ---
 
-## ⭐ Por dónde empezar a revisar (Top 3 Archivos)
+##  Por dónde empezar a revisar (Top 3 Destacados)
 
-Si tienes menos de 3 minutos para evaluar este repositorio, te recomiendo revisar directamente estos tres casos:
+Si tienes menos de 3 minutos para evaluar este portafolio, te recomiendo revisar directamente estos tres casos prácticos:
 
-1. **[Diseño de Base de Datos Normalizada + DDL](./02-modelado-y-ddl/README.md)** — Decisiones de modelado y restricciones reales.
-2. **[Estrategia de Backups y Simulación de Restore](./05-backups-y-recuperacion/README.md)** — Cómo garantizar cero pérdida de datos ante fallos.
-3. **[Optimización de Consulta Lenta con Índices](./06-rendimiento-y-monitoreo/README.md)** — Reducción de lecturas lógicas mediante planes de ejecución.
-
----
-
-## 🛠️ Stack y Herramientas Utilizadas
-
-* **Motor:** Microsoft SQL Server (2019 / 2022)
-* **Clientes:** SQL Server Management Studio (SSMS) / Azure Data Studio
-* **Modelado:** dbdiagram.io / Draw.io / SSMS Database Diagrams
-
+1. **[Proyectos Prácticos Integrales (`DB_Textil` y `DB_Granja
