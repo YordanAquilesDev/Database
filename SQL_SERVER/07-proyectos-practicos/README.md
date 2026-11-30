@@ -26,4 +26,4 @@ Modelo relacional enfocado en el registro, trazabilidad y supervisión operativa
 
 ### Diagrama Entidad-Relación (ERD)
 
-![Diagrama ER Monitoreo Granja](./DB_Granja.png)
+![Diagrama ER Monitoreo Granja](./DB_Granja.jpg)
