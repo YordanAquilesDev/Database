@@ -1,10 +1,10 @@
-#  Portafolio de Ingeniería y Administración de Bases de Datos (SQL Server)
+# 🗄️ Portafolio de Ingeniería y Administración de Bases de Datos (SQL Server)
 
 Repositorio técnico orientado a demostrar competencias prácticas en arquitectura interna, modelado relacional, programación T-SQL, seguridad granular, continuidad operativa y optimización de rendimiento en **Microsoft SQL Server**.
 
 ---
 
-##  Navegación Rápida por Módulos
+## 🧭 Navegación Rápida por Módulos
 
 Haz clic en cualquier módulo para explorar su documentación técnica, diagramas y scripts `.sql` ejecutables:
 
@@ -18,7 +18,7 @@ Haz clic en cualquier módulo para explorar su documentación técnica, diagrama
 
 ---
 
-## Resumen Ejecutivo del Repositorio
+## 📋 Resumen Ejecutivo del Repositorio
 
 Cada carpeta contiene su guía conceptual (`README.md`) acompañada de scripts `.sql` probados y comentados:
 
@@ -34,8 +34,25 @@ Cada carpeta contiene su guía conceptual (`README.md`) acompañada de scripts `
 
 ---
 
-##  Por dónde empezar a revisar (Top 3 Destacados)
+## ⭐ Por dónde empezar a revisar (Top 3 Destacados)
 
 Si tienes menos de 3 minutos para evaluar este portafolio, te recomiendo revisar directamente estos tres casos prácticos:
 
-1. **[Proyectos Prácticos Integrales (`DB_Textil` y `DB_Granja
+1. **[Proyectos Prácticos Integrales (`DB_Textil` y `DB_Granja`)](./07-proyectos-practicos/README.md)** — Modelado completo de negocio, diagramas ER y lógica operativa aplicada.
+2. **[Seguridad a Nivel de Fila (Row-Level Security) y Roles](./04-seguridad-y-acceso/README.md)** — Control de acceso granular para que cada usuario consulte únicamente los registros autorizados.
+3. **[Diagnóstico con Wait Stats, Query Store y DMVs](./06-rendimiento-y-monitoreo/README.md)** — Identificación de consultas con alto consumo de lecturas lógicas y tiempos de espera en el motor.
+
+---
+
+## 🗂️ Estructura del Directorio
+
+```text
+SQL_SERVER/
+├── 01-arquitectura-y-motor/       # Filegroups, almacenamiento físico e inspección de memoria (DMVs)
+├── 02-modelado-y-ddl/             # Normalización 1FN-3FN, restricciones de integridad y diagramas ERD
+├── 03-consultas-y-programacion/   # Consultas T-SQL avanzadas, vistas, funciones y procedimientos
+├── 04-seguridad-y-acceso/         # Logins, roles personalizados, DCL y Row-Level Security (RLS)
+├── 05-backups-y-recuperacion/     # Estrategias Full/Diff/Log, pruebas de Restore y modelos de recuperación
+├── 06-rendimiento-y-monitoreo/    # Análisis de planes de ejecución, índices, Wait Stats y Query Store
+├── 07-proyectos-practicos/        # Casos de estudio completos: DB_Textil y DB_Granja
+└── README.md                      # Índice general del portafolio
