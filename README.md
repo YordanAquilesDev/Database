@@ -11,7 +11,7 @@ Haz clic en cualquier módulo para explorar su documentación técnica, diagrama
 [![01 Arquitectura](https://img.shields.io/badge/01-Arquitectura_y_Motor-0078D4?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)](./01-arquitectura-y-motor)
 [![02 Modelado](https://img.shields.io/badge/02-Modelado_y_DDL-2EA44F?style=for-the-badge&logo=databricks&logoColor=white)](./02-modelado-y-ddl)
 [![03 T-SQL](https://img.shields.io/badge/03-Consultas_y_T--SQL-D97706?style=for-the-badge&logo=codeforces&logoColor=white)](./03-consultas-y-programacion)
-[![04 Seguridad](https://img.shields.io/badge/04-Seguridad_y_Acceso-DC2626?style=for-the-badge&logo=shield&logoColor=white)](./04-seguridad-y-acceso)
+[![04 Seguridad](https://img.shields.io/badge/04-Seguridad_y_Acceso-DC2626?style=for-the-badge&logo=shield&logoColor=white)](./SQL_SERVER/04-seguridad-y-acces)
 [![05 Backups](https://img.shields.io/badge/05-Backups_y_Recuperación-7C3AED?style=for-the-badge&logo=icloud&logoColor=white)](./05-backups-y-recuperacion)
 [![06 Rendimiento](https://img.shields.io/badge/06-Rendimiento_y_Monitoreo-0891B2?style=for-the-badge&logo=speedtest&logoColor=white)](./06-rendimiento-y-monitoreo)
 [![07 Proyectos](https://img.shields.io/badge/07-Proyectos_Prácticos-111827?style=for-the-badge&logo=github&logoColor=white)](./07-proyectos-practicos)
